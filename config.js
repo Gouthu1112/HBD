@@ -59,7 +59,25 @@ window.BDAY_CONFIG = {
     { src: "assets/images/photo6.jpg", caption: "" },
     { src: "assets/images/photo7.jpg", caption: "" },
     { src: "assets/images/photo8.jpg", caption: "" },
-    { src: "assets/images/photo3.jpg", caption: "" },
+    { src: "assets/images/photo9.jpg", caption: "" },
+    { src: "assets/images/photo10.jpg", caption: "" },
+    { src: "assets/images/photo11.jpg", caption: "" },
+    { src: "assets/images/photo12.jpg", caption: "" },
+    { src: "assets/images/photo13.jpg", caption: "" },
+    { src: "assets/images/photo14.jpg", caption: "" },
+    { src: "assets/images/photo15.jpg", caption: "" },
+    { src: "assets/images/photo16.jpg", caption: "" },
+    { src: "assets/images/photo17.jpg", caption: "" },
+    { src: "assets/images/photo18.jpg", caption: "" },
+    { src: "assets/images/photo19.jpg", caption: "" },
+    { src: "assets/images/photo20.jpg", caption: "" },
+    { src: "assets/images/photo21.jpg", caption: "" },
+    { src: "assets/images/photo22.jpg", caption: "" },
+    { src: "assets/images/photo23.jpg", caption: "" },
+    { src: "assets/images/photo24.jpg", caption: "" },
+    { src: "assets/images/photo25.jpg", caption: "" },
+    { src: "assets/images/photo26.jpg", caption: "" },
+    { src: "assets/images/photo27.jpg", caption: "" },
   ],
 
   /* ---------- 6. Music ----------------------------------------------------- */
@@ -95,7 +113,7 @@ so special to you
 
 that's why
 Let's make it...
-the best celebration ever
+the best celebration
 
 and let me share...
 a piece of happiness to you
@@ -140,9 +158,21 @@ that you experience today
 fill it with your most beautiful smile
 and make it the best memory..
 
+"From where we started to where we are now, 
+life has only gotten better with you in it. 
+I can’t wait to see everything 
+this next chapter brings us.
+
+Life is a lot of things, but with you by my side, 
+it’s mostly just home. 
+Happy birthday to my soon-to-be wife 
+and my lifelong best friend.
+
 lastly...
 I'd like to wish you one more time
 a very happy birthday Muddu ❤️
+
+Love You Lotzzzzzzzzzzzzzzzzzzzzzzzz...! 😘 💋 😚 ❤️‍🔥
 `,
 
   /* ---------- 8. Analytics (optional) -------------------------------------- */
@@ -164,7 +194,7 @@ a very happy birthday Muddu ❤️
       playMusic: "Play music"
     },
     countdown: {                                          // only if birthdayDate is in the future
-      slug: "INT. A DARK ROOM — NOT YET",
+      slug: "IN A DARK ROOM — NOT YET",
       lead: "Not yet, {nickname}.",
       line: "This room opens at midnight on your birthday.",
       oneDay: "{n} DAY",                                  // shown before the clock: 1 DAY 03:14:09
@@ -173,7 +203,7 @@ a very happy birthday Muddu ❤️
       timerLabel: "Time left until midnight"              // read aloud by screen readers
     },
     dark: {                                               // scene 1: the dark room
-      slug: "INT. A DARK ROOM — {time}",
+      // slug: "IN A DARK ROOM — {time}",
       leadOfficial: "It’s officially your birthday, {name}.",   // first hour of the day
       leadToday: "It’s your birthday, {name}.",                 // later on the birthday
       leadDefault: "Happy birthday, {name}.",                   // any other time
